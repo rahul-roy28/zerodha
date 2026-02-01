@@ -1,0 +1,7 @@
+Starting Debug...
+Testing Route Loading...
+✅ ./routes/authRoutes Loaded Successfully
+✅ ./routes/watchlistRoutes Loaded Successfully
+✅ ./routes/instrumentRoutes Loaded Successfully
+✅ ./routes/orderRoutes Loaded Successfully
+✅ ./routes/portfolioRoutes Loaded Successfully

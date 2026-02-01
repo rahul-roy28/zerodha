@@ -1,0 +1,20 @@
+[dotenv@17.2.3] injecting env (6) from .env -- tip: ΓÜÖ∩╕Å  suppress all logs with { quiet: true }
+E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\path-to-regexp\dist\index.js:96
+            throw new PathError(`Missing parameter name at index ${index}`, str);
+            ^
+
+PathError [TypeError]: Missing parameter name at index 1: *; visit https://git.new/pathToRegexpError for info
+    at name (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\path-to-regexp\dist\index.js:96:19)
+    at parse (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\path-to-regexp\dist\index.js:113:68)
+    at pathToRegexp (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\path-to-regexp\dist\index.js:267:58)
+    at Object.match (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\path-to-regexp\dist\index.js:237:30)
+    at matcher (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\router\lib\layer.js:86:23)
+    at new Layer (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\router\lib\layer.js:93:62)
+    at Function.route (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\router\index.js:428:17)
+    at Function.route (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\express\lib\application.js:257:22)
+    at Function.all (E:\User\Rahul Roy\Projects\Zerodha\server\node_modules\express\lib\application.js:495:20)
+    at Object.<anonymous> (E:\User\Rahul Roy\Projects\Zerodha\server\src\app.js:43:5) {
+  originalPath: '*'
+}
+
+Node.js v20.12.2

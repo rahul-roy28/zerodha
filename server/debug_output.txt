@@ -1,0 +1,9 @@
+[dotenv@17.2.3] injecting env (6) from .env -- tip: ≡ƒöÉ encrypt with Dotenvx: https://dotenvx.com
+Testing Route Loading...
+Γ£à ./routes/authRoutes Loaded Successfully
+Γ£à ./routes/watchlistRoutes Loaded Successfully
+Γ£à ./routes/instrumentRoutes Loaded Successfully
+Γ£à ./routes/orderRoutes Loaded Successfully
+Γ£à ./routes/portfolioRoutes Loaded Successfully
+(node:11708) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
